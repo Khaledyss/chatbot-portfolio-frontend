@@ -1,0 +1,98 @@
+ .welcome{
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+}
+
+
+.message-list {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+
+  padding: 20px;
+
+  height: 400px; /* Adjust as needed */
+
+  overflow-y: auto; /* Enables scrolling when messages overflow */
+
+  height: 80vh;
+
+   max-width: 600px;  /* Adjust this value to your preference */
+  margin: 0 auto;
+
+  ;
+
+}
+
+
+.message {
+
+  padding: 10px 15px;
+
+  border-radius: 18px;
+
+  max-width: 80%;
+
+  word-wrap: break-word;
+
+  margin: 0;
+
+  gap: 5px;
+  
+
+}
+
+
+.user-message {
+
+  align-self: flex-end;
+
+  background-color: black;
+
+  color: white;
+  
+  
+
+}
+
+
+.bot-message {
+
+  align-self: flex-start;
+
+  background-color: #e9e9eb;
+
+  color: black;
+
+  
+
+}
+
+
+.chat-input {
+  gap: 10px;
+  display: flex;
+  margin-left: 0.5vh;
+  align-items: center;
+  justify-content: center;
+
+} 
+
+.chat-txt{
+  border-radius: 10px;
+  height: 25px;
+}
+
+.send-btn{
+  height: 25px;
+  border-radius: 10px;
+
+}
